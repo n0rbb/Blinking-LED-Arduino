@@ -1,0 +1,2 @@
+Repositorio de cosicas de Arduino a nivel de registros, apoyándome fundamentalmente en la [ficha de datos](https://cdn.sparkfun.com/assets/c/a/8/e/4/Atmel-42735-8-bit-AVR-Microcontroller-ATmega328-328P_Datasheet.pdf) y la 
+[guía de referencia](https://github.com/eerimoq/hardware-reference/blob/master/Atmel/atmega328p%20reference%20manual.pdf) de ATmega328p. La idea de este repositorio es aprender un poco de programación _bare-metal_. 
